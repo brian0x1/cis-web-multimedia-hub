@@ -59,3 +59,8 @@ The way to install and run it is through being on Terminal (using a mac for this
 And to run the production build is by typing 
 
 "npm run build"
+
+
+## Screencast
+
+[Watch the terminal execution video ](evidence/week-3-screencast.mp4)
