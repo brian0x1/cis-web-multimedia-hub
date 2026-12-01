@@ -1,0 +1,148 @@
+:root {
+  color: #f7f7ff;
+  background: #070815;
+  font-family: Inter, Arial, sans-serif;
+  font-synthesis: none;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  padding: 32px 20px;
+  background:
+    radial-gradient(circle at top, #172358 0, #070815 46%),
+    #070815;
+}
+
+.page-header {
+  width: min(960px, 100%);
+  margin: 0 auto 24px;
+}
+
+.eyebrow,
+.panel-label {
+  margin: 0 0 6px;
+  color: #68e8ff;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+h1,
+h2,
+p {
+  margin-top: 0;
+}
+
+h1 {
+  margin-bottom: 10px;
+  color: #ffe600;
+  font-size: clamp(2rem, 5vw, 3.25rem);
+}
+
+.page-header > p:last-child {
+  max-width: 720px;
+  color: #c7cbed;
+  line-height: 1.6;
+}
+
+.workspace-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  width: min(960px, 100%);
+  margin: 0 auto;
+}
+
+.panel {
+  min-width: 0;
+  padding: 18px;
+  border: 1px solid #394273;
+  border-radius: 18px;
+  background: rgba(10, 13, 35, 0.94);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+}
+
+.panel-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.panel-heading h2 {
+  margin-bottom: 0;
+  font-size: 1.1rem;
+}
+
+.status-badge {
+  padding: 7px 10px;
+  border: 1px solid #5362a2;
+  border-radius: 999px;
+  color: #68e8ff;
+  background: #111735;
+  font-family: monospace;
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+#pacman-canvas,
+#screen {
+  display: block;
+  width: 384px;
+  max-width: 100%;
+  aspect-ratio: 1;
+  margin: 0 auto;
+  overflow: hidden;
+  border: 3px solid #253cff;
+  border-radius: 8px;
+  background: #000;
+  image-rendering: pixelated;
+}
+
+#screen canvas {
+  display: block;
+  width: 384px !important;
+  height: 384px !important;
+  max-width: 100%;
+  image-rendering: pixelated;
+}
+
+.coordinate-panel {
+  min-height: 76px;
+  margin-top: 14px;
+  padding: 12px 14px;
+  border: 1px solid #29315e;
+  border-radius: 10px;
+  background: #050713;
+  font-family: "Courier New", monospace;
+}
+
+.coordinate-panel p {
+  margin: 0;
+  line-height: 1.65;
+}
+
+.coordinate-panel p + p {
+  color: #ffe600;
+}
+
+.page-footer {
+  width: min(960px, 100%);
+  margin: 20px auto 0;
+  color: #aeb4dc;
+  text-align: center;
+}
+
+@media (max-width: 860px) {
+  .workspace-grid {
+    grid-template-columns: 1fr;
+  }
+}

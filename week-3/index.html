@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+  <title>Week 3 — Pac-Man Dual Renderer</title>
+</head>
+
+<body>
+  <header class="page-header">
+    <p class="eyebrow">CIS Web & Multimedia · Week 3</p>
+    <h1>Pac-Man: Canvas + melonJS</h1>
+    <p>
+      One keyboard controller updates a Canvas Pac-Man simulation
+      alongside a melonJS target workspace.
+    </p>
+  </header>
+
+  <main class="workspace-grid">
+    <section class="panel">
+      <div class="panel-heading">
+        <div>
+          <p class="panel-label">State 1</p>
+          <h2>HTML5 Canvas Renderer</h2>
+        </div>
+        <span id="canvas-state" class="status-badge">READY</span>
+      </div>
+
+      <canvas
+        id="pacman-canvas"
+        width="384"
+        height="384"
+        aria-label="Playable Pac-Man canvas"
+      ></canvas>
+
+      <div class="coordinate-panel">
+        <p id="pacman-coordinates">X: 0 px | Y: 0 px | Tile: (0, 0)</p>
+        <p id="pacman-score">Score: 0</p>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-heading">
+        <div>
+          <p class="panel-label">State 2</p>
+          <h2>melonJS Target Workspace</h2>
+        </div>
+        <span id="loader-status" class="status-badge">LOADING</span>
+      </div>
+
+      <div id="screen" aria-label="melonJS target canvas"></div>
+
+      <div class="coordinate-panel">
+        <p id="engine-coordinates">Target X: 0 px | Y: 0 px</p>
+        <p id="asset-status">Waiting for asynchronous assets…</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="page-footer">
+    Use the arrow keys or WASD to move Pac-Man.
+  </footer>
+
+  <script type="module" src="/src/index.js"></script>
+</body>
+</html>
